@@ -1,1 +1,0 @@
-Changed all sites for template change, $checkme and constant.php has to be included before everything else.
