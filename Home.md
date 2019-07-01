@@ -1,8 +1,5 @@
 Changed all sites for template change, $checkme and constant.php has to be included before everything else.
 ***
-
-Welcome to the vemapproject01 wiki!<br><br>
-***
 27.06<br>
 insert rightroles.php same as rolerights.php just switched the table so it fits barly on one page. the rolerights.php will be deleted i think.<br>
 have a nice day!
